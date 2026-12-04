@@ -1,12 +1,11 @@
 /** @type {import('next').NextConfig} */
 const nextConfig = {
   images: {
-    formats: ['image/avif', 'image/webp'],
-    // Cover art is generated as our own static SVGs in /public/images.
-    dangerouslyAllowSVG: true,
-    contentDispositionType: 'attachment',
-    contentSecurityPolicy: "default-src 'self'; script-src 'none'; sandbox;"
-  }
+    // All images are our own static files in /public/images (mostly SVGs).
+    // Serving them as-is turns off the Next.js image optimizer endpoint,
+    // which removes the image-optimizer security advisories that affect Next 14.
+    unoptimized: true,
+  },
 };
 
 module.exports = nextConfig;
