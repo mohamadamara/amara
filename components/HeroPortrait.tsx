@@ -38,7 +38,7 @@ export default function HeroPortrait() {
             <div className="relative aspect-[16/10]">
               <Image
                 src="/images/profile.jpg"
-                alt="Mohamad Aamara"
+                alt="Mohamad Amara"
                 fill
                 priority
                 sizes="(max-width: 1024px) 512px, 600px"
@@ -129,7 +129,7 @@ export default function HeroPortrait() {
                   <div className="min-w-0 flex-1">
                     <div className="flex items-center gap-1.5">
                       <p className="truncate text-xs font-semibold text-white sm:text-sm">
-                        Mohamad Aamara
+                        Mohamad Amara
                       </p>
                       <svg
                         aria-label="Verified"

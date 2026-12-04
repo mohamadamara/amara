@@ -8,7 +8,7 @@ const inter = Inter({
 });
 
 export const metadata: Metadata = {
-  title: "Mohamad Aamara — Selected Work",
+  title: "Mohamad Amara — Selected Work",
   description: "Premium web experiences designed and shipped with obsessive detail."
 };
 

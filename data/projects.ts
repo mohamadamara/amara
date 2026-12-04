@@ -30,8 +30,8 @@ export const projects: Project[] = [
       "Dark & light mode plus English/Arabic with full RTL support"
     ],
     techStack: ["Next.js", "TypeScript", "Supabase", "Tailwind", "PayPal"],
-    githubUrl: "https://github.com/yourname/flowly",
-    liveUrl: "https://flowly-demo.vercel.app",
+    githubUrl: "https://github.com/mohamadamara/flowly-ai-business-os",
+    liveUrl: "",
     imagePath: "/images/flowly.svg"
   },
   {
@@ -51,29 +51,29 @@ export const projects: Project[] = [
       "Environment-driven config with zero secrets in source"
     ],
     techStack: ["Vite", "React", "TypeScript", "Firebase", "PayPal"],
-    githubUrl: "https://github.com/yourname/hijab-store",
-    liveUrl: "https://hijab-store-demo.web.app",
+    githubUrl: "https://github.com/mohamadamara/hijab-store-ecommerce",
+    liveUrl: "",
     imagePath: "/images/hijab-store.svg"
   },
   {
     id: 10,
     slug: "gym-crm",
-    title: "Gym CRM",
-    shortDesc: "Solo-operator CRM for a small gym — members, check-ins, and renewals on one screen.",
+    title: "Gym Client Manager",
+    shortDesc: "Client and progress tracker for personal trainers: clients, measurements, and training sessions.",
     fullExplanation: [
-      "Gym CRM is built for the owner who runs a small gym alone. Instead of paying for an enterprise CRM full of features they'll never touch, the owner gets exactly what a one-person operation needs: member profiles with plan and status, one-tap check-ins, a weekly attendance grid, and a clear view of which memberships are about to expire.",
-      "The app is a single-page React application built on Vite, so it loads instantly and every interaction — checking a member in, renewing a plan, scanning the day's attendance — happens without a page reload. TypeScript and ESLint keep the codebase strict and clean, and the interface is deliberately minimal: one person, one screen, zero clutter."
+      "Gym Client Manager is built for personal trainers who want one place for their clients. The trainer signs in, keeps a profile for every client, records weight and other measurements over time, and sees each client's progress on a chart. Training sessions are planned per client and shown on an appointments page, and a dashboard gives quick stats.",
+      "Security is built in from the database up. Firebase Authentication handles sign-in, public sign-up is disabled, and Firestore security rules deny everything by default: every client document carries an ownerId, a trainer can only read or change their own clients, and measurements and schedules are checked against the parent client's owner."
     ],
     features: [
-      "Member profiles with plan and status at a glance",
-      "One-tap check-ins with a weekly attendance grid",
-      "Expiring-membership and renewal reminders",
-      "Instant, reload-free interactions via Vite SPA",
-      "Deliberately minimal single-owner workflow"
+      "Secure sign-in with Firebase Authentication",
+      "Client profiles with full details",
+      "Weight and measurement tracking with progress charts",
+      "Per-client training session planning",
+      "Owner-only access enforced by Firestore security rules"
     ],
-    techStack: ["React", "Vite", "TypeScript", "ESLint"],
-    githubUrl: "https://github.com/yourname/gym-crm",
-    liveUrl: "https://gym-crm-demo.vercel.app",
+    techStack: ["React", "Vite", "Firebase", "Firestore"],
+    githubUrl: "https://github.com/mohamadamara/gym-client-manager",
+    liveUrl: "",
     imagePath: "/images/gym-crm.svg"
   },
   {
@@ -94,8 +94,8 @@ export const projects: Project[] = [
       "SQLite audit history, duplicate-image detection, and 90%+ test coverage"
     ],
     techStack: ["Python", "FastAPI", "Claude API", "SQLite", "Docker"],
-    githubUrl: "https://github.com/yourname/ai-accident-forensics",
-    liveUrl: "https://crash-forensics-demo.fly.dev",
+    githubUrl: "https://github.com/mohamadamara/deep-fake2",
+    liveUrl: "",
     imagePath: "/images/ai-accident-forensics.svg"
   },
   {
@@ -116,8 +116,8 @@ export const projects: Project[] = [
       "Connection status in the top bar and bottom status bar"
     ],
     techStack: ["React", "Vite", "Supabase", "PostgreSQL", "CSS"],
-    githubUrl: "https://github.com/yourname/carshop-management",
-    liveUrl: "https://carshop-management-demo.vercel.app",
+    githubUrl: "https://github.com/mohamadamara/carshop-management-system2",
+    liveUrl: "",
     imagePath: "/images/carshop-management.svg"
   },
   {
@@ -137,8 +137,8 @@ export const projects: Project[] = [
       "Simple record → transcribe → review loop built in React"
     ],
     techStack: ["React", "JavaScript", "AI API", "Speech-to-Text"],
-    githubUrl: "https://github.com/yourname/aivoice",
-    liveUrl: "https://aivoice-demo.vercel.app",
+    githubUrl: "",
+    liveUrl: "",
     imagePath: "/images/aivoice.svg"
   }
 ];

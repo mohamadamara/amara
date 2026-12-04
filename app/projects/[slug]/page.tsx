@@ -83,24 +83,28 @@ export default function ProjectDetailPage({ params }: Props) {
                 </div>
 
                 <div className="flex flex-col gap-3 pt-2 sm:flex-row">
-                  <a
-                    href={project.liveUrl}
-                    target="_blank"
-                    rel="noreferrer"
-                    className="inline-flex min-h-11 flex-1 items-center justify-center gap-2 rounded-full bg-accent px-6 py-3 text-sm font-semibold text-stone-950 shadow-accent-glow transition-all duration-300 ease-premium hover:-translate-y-0.5 hover:bg-accent-bright hover:shadow-accent-soft sm:flex-none"
-                  >
-                    <span aria-hidden>↗</span>
-                    Live Demo
-                  </a>
-                  <a
-                    href={project.githubUrl}
-                    target="_blank"
-                    rel="noreferrer"
-                    className="inline-flex min-h-11 flex-1 items-center justify-center gap-2 rounded-full border border-white/10 bg-white/5 px-6 py-3 text-sm font-medium text-white transition-all duration-300 ease-premium hover:-translate-y-0.5 hover:border-white/20 sm:flex-none"
-                  >
-                    <span aria-hidden>⌥</span>
-                    GitHub Repo
-                  </a>
+                  {project.liveUrl && (
+                    <a
+                      href={project.liveUrl}
+                      target="_blank"
+                      rel="noreferrer"
+                      className="inline-flex min-h-11 flex-1 items-center justify-center gap-2 rounded-full bg-accent px-6 py-3 text-sm font-semibold text-stone-950 shadow-accent-glow transition-all duration-300 ease-premium hover:-translate-y-0.5 hover:bg-accent-bright hover:shadow-accent-soft sm:flex-none"
+                    >
+                      <span aria-hidden>↗</span>
+                      Live Demo
+                    </a>
+                  )}
+                  {project.githubUrl && (
+                    <a
+                      href={project.githubUrl}
+                      target="_blank"
+                      rel="noreferrer"
+                      className="inline-flex min-h-11 flex-1 items-center justify-center gap-2 rounded-full border border-white/10 bg-white/5 px-6 py-3 text-sm font-medium text-white transition-all duration-300 ease-premium hover:-translate-y-0.5 hover:border-white/20 sm:flex-none"
+                    >
+                      <span aria-hidden>⌥</span>
+                      GitHub Repo
+                    </a>
+                  )}
                 </div>
               </header>
             </Reveal>

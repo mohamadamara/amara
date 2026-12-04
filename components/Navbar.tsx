@@ -28,7 +28,7 @@ export default function Navbar() {
           <span className="logo-gradient flex h-8 w-8 items-center justify-center rounded-lg text-sm font-semibold text-stone-950 shadow-accent-glow">
             M
           </span>
-          Mohamad Aamara
+          Mohamad Amara
         </Link>
 
         <div className="hidden items-center gap-8 md:flex">
